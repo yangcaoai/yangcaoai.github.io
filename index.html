@@ -139,18 +139,20 @@
 
 
 
- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+ <table class="paper-list" role="presentation">
+   <colgroup><col class="paper-media-column"><col></colgroup>
+   <tbody>
 
           <tr id="partagent">
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <a href="https://yangcaoai.github.io/PartAgent_ProjectPage/#showcase" aria-label="Watch the PartAgent segmentation showcase">
-                <video width="200" height="113" style="display:block;max-width:100%;height:auto" autoplay muted loop playsinline preload="metadata" poster="images/partagent.webp" aria-label="PartAgent demo showing 3D objects segmented into colored parts">
+            <td class="paper-media">
+              <a href="https://yangcaoai.github.io/PartAgent_ProjectPage/#showcase" aria-label="Watch the PartAgent segmentation showcase" class="paper-thumbnail">
+                <video width="200" height="113" autoplay muted loop playsinline preload="metadata" poster="images/partagent.webp" aria-label="PartAgent demo showing 3D objects segmented into colored parts">
                   <source src="assets/videos/partagent-preview.mp4" type="video/mp4">
                   <img src="images/partagent.webp" width="200" alt="3D objects segmented into colored parts by PartAgent">
                 </video>
               </a>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
               <a href="https://arxiv.org/pdf/2611.32554">
                 <papertitle>PartAgent: Agentic 3D Part Segmentation via Expert Integration and Closed-Loop Refinement</papertitle>
               </a>
@@ -168,15 +170,15 @@
           </tr>
 
           <tr>
-            <td style="padding:20px;width:25%;vertical-align:middle">
-              <a href="https://yangcaoai.github.io/SpatialSpeak/#demo" aria-label="Watch the SpatialSpeak demo on the project page">
-                <video width="200" height="113" style="display:block;max-width:100%;height:auto" autoplay muted loop playsinline preload="metadata" poster="images/spatialspeak.webp" aria-label="SpatialSpeak demo: rotating 3D reconstructions and spatial reasoning responses">
+            <td class="paper-media">
+              <a href="https://yangcaoai.github.io/SpatialSpeak/#demo" aria-label="Watch the SpatialSpeak demo on the project page" class="paper-thumbnail">
+                <video width="200" height="113" autoplay muted loop playsinline preload="metadata" poster="images/spatialspeak.webp" aria-label="SpatialSpeak demo: rotating 3D reconstructions and spatial reasoning responses">
                   <source src="assets/videos/spatialspeak-preview.mp4" type="video/mp4">
                   <img src="images/spatialspeak.webp" width="200" alt="SpatialSpeak: 3D reconstruction and spatial reasoning demo">
                 </video>
               </a>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
               <a href="https://arxiv.org/pdf/2609.33616">
                 <papertitle>SpatialSpeak: QA-Native Reconstruction with Local and Global Context for Spatial Chain-of-Thought Reasoning</papertitle>
               </a>
@@ -193,11 +195,11 @@
           </tr>
 
           <tr onmouseout="switchnerf_stop()" onmouseover="switchnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td class="paper-media">
               <!-- <div id='ssrnet_anim' class='hidden'>
                 <a href=""><img src="images/ECCV2012_small.gif"></a>
               </div> -->
-              <div id='switchnerf_still'><img src="images/vggtdet.png" width="200"></div>
+              <div id='switchnerf_still' class="paper-thumbnail"><img src="images/vggtdet.png" width="200"></div>
               <script type="text/javascript">
                 function switchnerf_start() {
                   document.getElementById('eccv12_anim').style.display = 'inline';
@@ -211,7 +213,7 @@
                 switchnerf_stop()
               </script>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
                <!-- <a href="switchnerf"> -->
               <a href="https://arxiv.org/pdf/2603.00912.pdf">
                 <papertitle>VGGT-Det: Mining VGGT Internal Priors for Sensor-Geometry-Free Multi-View Indoor 3D Object Detection</papertitle>
@@ -235,14 +237,12 @@
             </td>
           </tr>
    
-<table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
           <tr onmouseout="switchnerf_stop()" onmouseover="switchnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td class="paper-media">
               <!-- <div id='ssrnet_anim' class='hidden'>
                 <a href=""><img src="images/ECCV2012_small.gif"></a>
               </div> -->
-              <div id='switchnerf_still'><img src="images/3dgs_det_fig1.png" width="200"></div>
+              <div id='switchnerf_still' class="paper-thumbnail"><img src="images/3dgs_det_fig1.png" width="200"></div>
               <script type="text/javascript">
                 function switchnerf_start() {
                   document.getElementById('eccv12_anim').style.display = 'inline';
@@ -256,7 +256,7 @@
                 switchnerf_stop()
               </script>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
                <!-- <a href="switchnerf"> -->
               <a href="https://arxiv.org/pdf/2410.01647.pdf">
                 <papertitle>3DGS-DET: Empower 3D Gaussian Splatting with Boundary Guidance and Box-Focused Sampling for Indoor 3D Object Detection</papertitle>
@@ -280,14 +280,12 @@
             </td>
           </tr>
   
- <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
           <tr onmouseout="switchnerf_stop()" onmouseover="switchnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td class="paper-media">
               <!-- <div id='ssrnet_anim' class='hidden'>
                 <a href=""><img src="images/ECCV2012_small.gif"></a>
               </div> -->
-              <div id='switchnerf_still'><img src="images/codav2.png" width="200"></div>
+              <div id='switchnerf_still' class="paper-thumbnail"><img src="images/codav2.png" width="200"></div>
               <script type="text/javascript">
                 function switchnerf_start() {
                   document.getElementById('eccv12_anim').style.display = 'inline';
@@ -301,7 +299,7 @@
                 switchnerf_stop()
               </script>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
                <!-- <a href="switchnerf"> -->
               <a href="https://arxiv.org/pdf/2406.00830.pdf">
                 <papertitle>CoDAv2: Collaborative Novel Object Discovery and Box-Guided Cross-Modal Alignment for Open-Vocabulary 3D Object Detection</papertitle>
@@ -329,14 +327,12 @@
 
  
   
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
           <tr onmouseout="switchnerf_stop()" onmouseover="switchnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td class="paper-media">
               <!-- <div id='ssrnet_anim' class='hidden'>
                 <a href=""><img src="images/ECCV2012_small.gif"></a>
               </div> -->
-              <div id='switchnerf_still'><img src="images/ov3d_det.png" width="200"></div>
+              <div id='switchnerf_still' class="paper-thumbnail"><img src="images/ov3d_det.png" width="200"></div>
               <script type="text/javascript">
                 function switchnerf_start() {
                   document.getElementById('eccv12_anim').style.display = 'inline';
@@ -350,7 +346,7 @@
                 switchnerf_stop()
               </script>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
                <!-- <a href="switchnerf"> -->
               <a href="https://arxiv.org/pdf/2310.02960.pdf">
                 <papertitle>CoDA: Collaborative Novel Box Discovery and Cross-modal Alignment for Open-vocabulary 3D Object Detection</papertitle>
@@ -377,11 +373,11 @@
 
 
 <tr onmouseout="gbinet_stop()" onmouseover="gbinet_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td class="paper-media">
               <!-- <div id='ssrnet_anim' class='hidden'>
                 <a href=""><img src="images/ECCV2012_small.gif"></a>
               </div> -->
-              <div id='gbinet_still'><img src="images/fakemix.png" width="200"></div>
+              <div id='gbinet_still' class="paper-thumbnail"><img src="images/fakemix.png" width="200"></div>
               <script type="text/javascript">
                 function gbinet_start() {
                   document.getElementById('eccv12_anim').style.display = 'inline';
@@ -395,7 +391,7 @@
                 gbinet_stop()
               </script>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
               <a href="https://arxiv.org/pdf/2103.13279.pdf">
                 <papertitle>FakeMix Augmentation Improves Transparent Object Detection</papertitle>
               </a>
@@ -416,11 +412,11 @@
 
 
           <tr onmouseout="deepdt_stop()" onmouseover="deepdt_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td class="paper-media">
               <!-- <div id='ssrnet_anim' class='hidden'>
                 <a href=""><img src="images/ECCV2012_small.gif"></a>
               </div> -->
-              <div id='deepdt_still'><img src="images/cpfp.png" width="200"></div>
+              <div id='deepdt_still' class="paper-thumbnail"><img src="images/cpfp.png" width="200"></div>
               <script type="text/javascript">
                 function deepdt_start() {
                   document.getElementById('eccv12_anim').style.display = 'inline';
@@ -434,13 +430,12 @@
                 deepdt_stop()
               </script>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
               <a href="https://openaccess.thecvf.com/content_CVPR_2019/papers/Zhao_Contrast_Prior_and_Fluid_Pyramid_Integration_for_RGBD_Salient_Object_CVPR_2019_paper.pdf">
                 <papertitle>Contrast Prior and Fluid Pyramid Integration for RGBD Salient Object Detection</papertitle>
               </a>
               <br>
               Jia-Xing Zhao*, <strong>Yang Cao*</strong>, Deng-Ping Fan*, Ming-Ming Cheng, Xuan-Yi Li, Le Zhang.
-              <br>
               <br>
               <em>CVPR</em>, 2019
               <br>
@@ -456,14 +451,12 @@
 
 
    
-    <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
-
           <tr onmouseout="switchnerf_stop()" onmouseover="switchnerf_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td class="paper-media">
               <!-- <div id='ssrnet_anim' class='hidden'>
                 <a href=""><img src="images/ECCV2012_small.gif"></a>
               </div> -->
-              <div id='switchnerf_still'><img src="images/unit.png" width="200"></div>
+              <div id='switchnerf_still' class="paper-thumbnail"><img src="images/unit.png" width="200"></div>
               <script type="text/javascript">
                 function switchnerf_start() {
                   document.getElementById('eccv12_anim').style.display = 'inline';
@@ -477,7 +470,7 @@
                 switchnerf_stop()
               </script>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
                <!-- <a href="switchnerf"> -->
               <a href="https://arxiv.org/pdf/2409.04095.pdf">
                 <papertitle>UNIT: Unifying Image and Text Recognition in One Vision Encoder</papertitle>
@@ -503,11 +496,11 @@
 
 
           <tr onmouseout="ssrnet_stop()" onmouseover="ssrnet_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td class="paper-media">
               <!-- <div id='ssrnet_anim' class='hidden'>
                 <a href=""><img src="images/ssrnet_teaser.png"></a>
               </div> -->
-              <div id='ssrnet_still'><img src="images/oaa.png" width="200"></div>
+              <div id='ssrnet_still' class="paper-thumbnail"><img src="images/oaa.png" width="200"></div>
               <script type="text/javascript">
                 function ssrnet_start() {
                   document.getElementById('eccv12_anim').style.display = 'inline';
@@ -521,32 +514,29 @@
                 ssrnet_stop()
               </script>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
               <a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Jiang_Integral_Object_Mining_via_Online_Attention_Accumulation_ICCV_2019_paper.pdf">
                 <papertitle>Integral Object Mining via Online Attention Accumulation</papertitle>
               </a>
               <br>
               Peng-Tao Jiang, Qi-Bin Hou, <strong>Yang Cao</strong>, Ming-Ming Cheng, Yun-Chao Wei, Hong-Kai Xiong
               <br>
-              <br>
               <em>ICCV</em>, 2019
               <br>
               <a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Jiang_Integral_Object_Mining_via_Online_Attention_Accumulation_ICCV_2019_paper.pdf">paper</a> /
               <a href="https://github.com/PengtaoJiang/OAA">code</a>
 
-              <br>
-              <br>
 
             </td>
           </tr>
 
 
           <tr onmouseout="gbinet_stop()" onmouseover="gbinet_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td class="paper-media">
               <!-- <div id='ssrnet_anim' class='hidden'>
                 <a href=""><img src="images/ECCV2012_small.gif"></a>
               </div> -->
-              <div id='gbinet_still'><img src="images/egnet.png" width="200"></div>
+              <div id='gbinet_still' class="paper-thumbnail"><img src="images/egnet.png" width="200"></div>
               <script type="text/javascript">
                 function gbinet_start() {
                   document.getElementById('eccv12_anim').style.display = 'inline';
@@ -560,13 +550,12 @@
                 gbinet_stop()
               </script>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
               <a href="gbinet">
                 <papertitle>EGNet: Edge Guidance Network for Salient Object Detection</papertitle>
               </a>
               <br>
               Jia-Xing Zhao, Jiang-Jiang Liu, Deng-Ping Fan, <strong>Yang Cao</strong>, Ju-Feng Yang, Ming-Ming Cheng
-              <br>
               <br>
               <em>ICCV</em>, 2019
               <br>
@@ -576,11 +565,11 @@
           </tr>
 
           <tr onmouseout="gbinet_stop()" onmouseover="gbinet_start()">
-            <td style="padding:20px;width:25%;vertical-align:middle">
+            <td class="paper-media">
               <!-- <div id='ssrnet_anim' class='hidden'>
                 <a href=""><img src="images/ECCV2012_small.gif"></a>
               </div> -->
-              <div id='gbinet_still'><img src="images/emeasure.png" width="200"></div>
+              <div id='gbinet_still' class="paper-thumbnail"><img src="images/emeasure.png" width="200"></div>
               <script type="text/javascript">
                 function gbinet_start() {
                   document.getElementById('eccv12_anim').style.display = 'inline';
@@ -594,7 +583,7 @@
                 gbinet_stop()
               </script>
             </td>
-            <td width="75%" valign="middle">
+            <td class="paper-details">
               <a href="https://arxiv.org/pdf/1805.10421.pdf">
                 <papertitle>E-measure: Enhanced-alignment Measure for Binary Foreground Map Evaluation</papertitle>
               </a>
